@@ -1,0 +1,163 @@
+{
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "report_date": "2026-12-06",
+ "covers_day": "2026-12-05",
+ "reviewed": true,
+ "generated": "2026-12-06T06:22:48.900Z",
+ "casualties": {
+  "since_invasion": 1670117,
+  "reported_for_day": 2293,
+  "last_7_days": 16652,
+  "avg_7_day": 2379,
+  "estimated_deaths": 794294,
+  "deaths_share_pct": 58,
+  "note": "Killed and wounded, General Staff of Ukraine. Deaths are an estimate from that figure."
+ },
+ "equipment": {
+  "total": {
+   "label": "Total equipment losses",
+   "since_invasion": 931472,
+   "reported_for_day": 1891,
+   "avg_7_day": 2052
+  },
+  "uav": {
+   "label": "Drones (UAV)",
+   "since_invasion": 634979,
+   "reported_for_day": 1315,
+   "avg_7_day": 1394
+  },
+  "land": {
+   "label": "Total land-based equipment",
+   "since_invasion": 290316,
+   "reported_for_day": 551,
+   "avg_7_day": 652
+  },
+  "unarm": {
+   "label": "Unarmored vehicles",
+   "since_invasion": 185891,
+   "reported_for_day": 499,
+   "avg_7_day": 567
+  },
+  "arty": {
+   "label": "Artillery units",
+   "since_invasion": 53327,
+   "reported_for_day": 34,
+   "avg_7_day": 55
+  },
+  "robot": {
+   "label": "Ground robotic systems",
+   "since_invasion": 3311,
+   "reported_for_day": 5,
+   "avg_7_day": 7
+  },
+  "spec": {
+   "label": "Special equipment",
+   "since_invasion": 4997,
+   "reported_for_day": 2,
+   "avg_7_day": 5
+  },
+  "apc": {
+   "label": "Armored personnel vehicles",
+   "since_invasion": 26115,
+   "reported_for_day": 6,
+   "avg_7_day": 10
+  },
+  "tank": {
+   "label": "Tanks",
+   "since_invasion": 12543,
+   "reported_for_day": 0,
+   "avg_7_day": 3
+  },
+  "mlrs": {
+   "label": "MLRS",
+   "since_invasion": 2335,
+   "reported_for_day": 5,
+   "avg_7_day": 3
+  },
+  "ad": {
+   "label": "Air defence systems",
+   "since_invasion": 1797,
+   "reported_for_day": 0,
+   "avg_7_day": 2
+  },
+  "missile": {
+   "label": "Cruise missiles",
+   "since_invasion": 5326,
+   "reported_for_day": 25,
+   "avg_7_day": 7
+  },
+  "plane": {
+   "label": "Aircraft",
+   "since_invasion": 457,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "heli": {
+   "label": "Helicopters",
+   "since_invasion": 356,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "boat": {
+   "label": "Warships and boats",
+   "since_invasion": 36,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "sub": {
+   "label": "Submarines",
+   "since_invasion": 2,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  }
+ },
+ "front": {
+  "combat_engagements": 117,
+  "kamikaze_drones_front": 8543,
+  "shelling_attacks": 1699,
+  "air_strikes": 66,
+  "guided_bombs": 206,
+  "mlrs_strikes": 20,
+  "ua_air_artillery_strikes": 2,
+  "ua_strike_drones": null
+ },
+ "overnight_air_attack": {
+  "drones_launched": 127,
+  "drone_interception_pct": 92,
+  "jet_drones": 54,
+  "missiles_launched": 0,
+  "missiles_shot_down": 0,
+  "locations_hit": 11
+ },
+ "russian_mod_drone_claim": {
+  "date": "2026-12-06",
+  "night": 417,
+  "day": 332,
+  "total": 749
+ },
+ "key_targets_hit": [
+  {
+   "target": "Results of the hit on the workshops of the Sverdlov plant and the 53rd arsenal of the GRAU",
+   "categories": [
+    "Defence industry",
+    "Ammo & logistics"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43086"
+  }
+ ],
+ "area_week": {
+  "start": "2026-11-22",
+  "end": "2026-11-29",
+  "km2": 51.8,
+  "source": "DeepState",
+  "sign": "+ = Russian net gain, − = Ukrainian net gain"
+ },
+ "confirmed_by_name": {
+  "russian_deaths_mediazona": 289136,
+  "mediazona_as_of": "2026-11-23",
+  "ukrainian_killed_ualosses": 106285,
+  "ualosses_as_of": "2026-10-25",
+  "russian_equipment_visually_confirmed_oryx": 24341
+ }
+}

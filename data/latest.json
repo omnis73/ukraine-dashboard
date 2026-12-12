@@ -1,0 +1,187 @@
+{
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "report_date": "2026-12-12",
+ "covers_day": "2026-12-11",
+ "reviewed": true,
+ "generated": "2026-12-12T06:40:02.012Z",
+ "casualties": {
+  "since_invasion": 1682559,
+  "reported_for_day": 1645,
+  "last_7_days": 14735,
+  "avg_7_day": 2105,
+  "estimated_deaths": 801510,
+  "deaths_share_pct": 58,
+  "note": "Killed and wounded, General Staff of Ukraine. Deaths are an estimate from that figure."
+ },
+ "equipment": {
+  "total": {
+   "label": "Total equipment losses",
+   "since_invasion": 941565,
+   "reported_for_day": 1614,
+   "avg_7_day": 1712
+  },
+  "uav": {
+   "label": "Drones (UAV)",
+   "since_invasion": 641484,
+   "reported_for_day": 1147,
+   "avg_7_day": 1117
+  },
+  "land": {
+   "label": "Total land-based equipment",
+   "since_invasion": 293870,
+   "reported_for_day": 433,
+   "avg_7_day": 586
+  },
+  "unarm": {
+   "label": "Unarmored vehicles",
+   "since_invasion": 189034,
+   "reported_for_day": 365,
+   "avg_7_day": 520
+  },
+  "arty": {
+   "label": "Artillery units",
+   "since_invasion": 53549,
+   "reported_for_day": 30,
+   "avg_7_day": 37
+  },
+  "robot": {
+   "label": "Ground robotic systems",
+   "since_invasion": 3354,
+   "reported_for_day": 6,
+   "avg_7_day": 7
+  },
+  "spec": {
+   "label": "Special equipment",
+   "since_invasion": 5015,
+   "reported_for_day": 4,
+   "avg_7_day": 3
+  },
+  "apc": {
+   "label": "Armored personnel vehicles",
+   "since_invasion": 26212,
+   "reported_for_day": 24,
+   "avg_7_day": 15
+  },
+  "tank": {
+   "label": "Tanks",
+   "since_invasion": 12552,
+   "reported_for_day": 2,
+   "avg_7_day": 1
+  },
+  "mlrs": {
+   "label": "MLRS",
+   "since_invasion": 2346,
+   "reported_for_day": 1,
+   "avg_7_day": 2
+  },
+  "ad": {
+   "label": "Air defence systems",
+   "since_invasion": 1808,
+   "reported_for_day": 1,
+   "avg_7_day": 2
+  },
+  "missile": {
+   "label": "Cruise missiles",
+   "since_invasion": 5360,
+   "reported_for_day": 34,
+   "avg_7_day": 8
+  },
+  "plane": {
+   "label": "Aircraft",
+   "since_invasion": 457,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "heli": {
+   "label": "Helicopters",
+   "since_invasion": 356,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "boat": {
+   "label": "Warships and boats",
+   "since_invasion": 36,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "sub": {
+   "label": "Submarines",
+   "since_invasion": 2,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  }
+ },
+ "front": {
+  "combat_engagements": 131,
+  "kamikaze_drones_front": 7114,
+  "shelling_attacks": 1764,
+  "air_strikes": 61,
+  "guided_bombs": 199,
+  "mlrs_strikes": null,
+  "ua_air_artillery_strikes": 6,
+  "ua_strike_drones": null
+ },
+ "overnight_air_attack": {
+  "status": "reported",
+  "drones_launched": 151,
+  "drone_interception_pct": 89,
+  "jet_drones": 86,
+  "missiles_launched": 0,
+  "missiles_shot_down": 0,
+  "locations_hit": 20
+ },
+ "russian_mod_drone_claim": {
+  "date": "2026-12-12",
+  "night": 892,
+  "day": 309,
+  "total": 1201
+ },
+ "key_targets_hit": [
+  {
+   "target": "The unit's communication hub",
+   "categories": [
+    "Radar, EW & comms"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43142"
+  },
+  {
+   "target": "Novatek Ust-Luga refinery, Leningrad region",
+   "categories": [
+    "Oil & fuel"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43145"
+  },
+  {
+   "target": "Bolkhov semiconductor devices plant (production shop hit), Oryol region",
+   "categories": [
+    "Defence industry"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43142"
+  },
+  {
+   "target": "Electronic warfare unit near Novooleksandrivka, Kherson region",
+   "categories": [
+    "Radar, EW & comms"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43142"
+  }
+ ],
+ "area_week": {
+  "start": "2026-11-29",
+  "end": "2026-12-06",
+  "km2": -121.7,
+  "source": "DeepState",
+  "sign": "+ = Russian net gain, − = Ukrainian net gain"
+ },
+ "confirmed_by_name": {
+  "russian_deaths_mediazona": 291929,
+  "mediazona_as_of": "2026-12-07",
+  "ukrainian_killed_ualosses": 106285,
+  "ualosses_as_of": "2026-10-25",
+  "russian_equipment_visually_confirmed_oryx": 24365
+ }
+}

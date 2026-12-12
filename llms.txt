@@ -1,0 +1,38 @@
+# Russia's War Against Ukraine: Daily Data Dashboard
+
+> Daily figures on Russia's war against Ukraine since 24 February 2022, from the General Staff of Ukraine's Armed Forces,
+> Ukraine's Air Force and independent sources (Mediazona, UALosses, Oryx, DeepState, ISW, the UN). Made by Ragnar Bjartur Guðmundsson.
+> Updated every morning after the General Staff report (about 09:00-10:00 Kyiv time), reviewed by hand, with smaller updates during the day.
+
+Figures are the sources' own claims. Russian casualties are killed and wounded combined, as reported by Ukraine's General Staff.
+The pages draw their figures with JavaScript; for machine reading, use the data files below.
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Reuse freely, including commercially, with credit to Ragnar Bjartur Guðmundsson / ukraine.vefgreining.is. This covers the compilation; the underlying figures come from the named sources, whose own terms also apply.
+
+## Data
+- [Daily figures, CSV](https://ukraine.vefgreining.is/data/daily.csv): one row per day since 5 March 2022 (casualties, equipment by type, combat engagements, Russian strikes, overnight drone and missile attacks, Ukrainian strikes, Russian MoD claims)
+- [Daily figures, JSON](https://ukraine.vefgreining.is/data/daily.json): the same, with column notes
+- [Latest report, JSON](https://ukraine.vefgreining.is/data/latest.json) and [plain text](https://ukraine.vefgreining.is/data/latest.txt)
+- [Column notes, sources and citation](https://ukraine.vefgreining.is/data/README.txt)
+
+## Pages
+- [Dashboard](https://ukraine.vefgreining.is/): today's figures: Russian losses, combat, air attacks, key targets hit, territory, civilians, power grid
+- [Summary](https://ukraine.vefgreining.is/summary.html): every General Staff and Air Force figure on one page, for any day or week
+- [Any day](https://ukraine.vefgreining.is/day.html): the figures for any day since March 2022
+- [Week in review](https://ukraine.vefgreining.is/week.html): a week against the week before
+- [Month in review](https://ukraine.vefgreining.is/month.html): a calendar month against the month before
+- [Compared with a year ago](https://ukraine.vefgreining.is/year.html): last 30 days, last month and year to date against a year earlier
+- [Timeline](https://ukraine.vefgreining.is/timeline.html): key events month by month against casualties, combat, territory and drone attacks
+- [About and contact](https://ukraine.vefgreining.is/about.html): who makes the dashboard, how the figures are collected and how to cite them
+
+## Latest report
+Latest report: 12 Dec 2026 (figures for 11 Dec 2026).
+Russian casualties (killed and wounded) since 24 Feb 2022: 1,682,559, of which 1,645 reported for 11 Dec 2026 (7-day average 2,105). Estimated deaths: 801,510. Source: General Staff of Ukraine.
+Russian equipment losses since the invasion: 941,565 (+1,614 for the day): tanks 12,552 (+2); armored personnel vehicles 26,212 (+24); artillery units 53,549 (+30); MLRS 2,346 (+1); air defence systems 1,808 (+1); aircraft 457 (+0); helicopters 356 (+0); warships and boats 36 (+0); submarines 2 (+0); drones (UAV) 641,484 (+1,147); cruise missiles 5,360 (+34); unarmored vehicles 189,034 (+365); special equipment 5,015 (+4); ground robotic systems 3,354 (+6).
+At the front on 11 Dec 2026: combat engagements 131; Russian kamikaze drones used at the front 7,114; shelling attacks 1,764; air strikes 61; guided aerial bombs 199; Ukrainian air and artillery strikes 6.
+Overnight air attack (Air Force of Ukraine): 151 strike and jet drones launched, 89% shot down or suppressed; 20 locations hit or affected by debris.
+Civilians in the overnight attack: 0 killed, 12 injured (State Emergency Service).
+Russia's Ministry of Defence claims it shot down 1,201 Ukrainian drones (claim, not verified).
+Key targets hit, per the General Staff: The unit's communication hub (Deep Strike); Novatek Ust-Luga refinery, Leningrad region (Deep Strike); Bolkhov semiconductor devices plant (production shop hit), Oryol region (Deep Strike); Electronic warfare unit near Novooleksandrivka, Kherson region (Deep Strike).
+Territory, week 29 Nov 2026 to 6 Dec 2026 (DeepState): Ukrainian net gain of 121.7 km².
+Russian deaths confirmed by name (Mediazona, 7 Dec 2026): 291,929. Russian equipment losses visually confirmed (Oryx): 24,365.
+Open data: https://ukraine.vefgreining.is/data/ (daily.csv, daily.json, latest.json). Source: Russia's War Against Ukraine dashboard by Ragnar Bjartur Guðmundsson, https://ukraine.vefgreining.is/

@@ -1,0 +1,171 @@
+{
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "report_date": "2026-12-19",
+ "covers_day": "2026-12-18",
+ "reviewed": true,
+ "generated": "2026-12-19T06:38:45.986Z",
+ "casualties": {
+  "since_invasion": 1694757,
+  "reported_for_day": 1718,
+  "last_7_days": 12198,
+  "avg_7_day": 1743,
+  "estimated_deaths": 808585,
+  "deaths_share_pct": 58,
+  "note": "Killed and wounded, General Staff of Ukraine. Deaths are an estimate from that figure."
+ },
+ "equipment": {
+  "total": {
+   "label": "Total equipment losses",
+   "since_invasion": 951901,
+   "reported_for_day": 1077,
+   "avg_7_day": 1477
+  },
+  "uav": {
+   "label": "Drones (UAV)",
+   "since_invasion": 648550,
+   "reported_for_day": 678,
+   "avg_7_day": 1009
+  },
+  "land": {
+   "label": "Total land-based equipment",
+   "since_invasion": 297140,
+   "reported_for_day": 399,
+   "avg_7_day": 467
+  },
+  "unarm": {
+   "label": "Unarmored vehicles",
+   "since_invasion": 191854,
+   "reported_for_day": 355,
+   "avg_7_day": 403
+  },
+  "arty": {
+   "label": "Artillery units",
+   "since_invasion": 53754,
+   "reported_for_day": 21,
+   "avg_7_day": 29
+  },
+  "robot": {
+   "label": "Ground robotic systems",
+   "since_invasion": 3399,
+   "reported_for_day": 8,
+   "avg_7_day": 6
+  },
+  "spec": {
+   "label": "Special equipment",
+   "since_invasion": 5042,
+   "reported_for_day": 0,
+   "avg_7_day": 4
+  },
+  "apc": {
+   "label": "Armored personnel vehicles",
+   "since_invasion": 26350,
+   "reported_for_day": 8,
+   "avg_7_day": 20
+  },
+  "tank": {
+   "label": "Tanks",
+   "since_invasion": 12565,
+   "reported_for_day": 2,
+   "avg_7_day": 2
+  },
+  "mlrs": {
+   "label": "MLRS",
+   "since_invasion": 2358,
+   "reported_for_day": 4,
+   "avg_7_day": 2
+  },
+  "ad": {
+   "label": "Air defence systems",
+   "since_invasion": 1818,
+   "reported_for_day": 1,
+   "avg_7_day": 1
+  },
+  "missile": {
+   "label": "Cruise missiles",
+   "since_invasion": 5360,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "plane": {
+   "label": "Aircraft",
+   "since_invasion": 457,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "heli": {
+   "label": "Helicopters",
+   "since_invasion": 356,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "boat": {
+   "label": "Warships and boats",
+   "since_invasion": 36,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  },
+  "sub": {
+   "label": "Submarines",
+   "since_invasion": 2,
+   "reported_for_day": 0,
+   "avg_7_day": 0
+  }
+ },
+ "front": {
+  "combat_engagements": 115,
+  "kamikaze_drones_front": 5655,
+  "shelling_attacks": 1636,
+  "air_strikes": 75,
+  "guided_bombs": 239,
+  "mlrs_strikes": 40,
+  "ua_air_artillery_strikes": 0,
+  "ua_strike_drones": null
+ },
+ "overnight_air_attack": {
+  "status": "reported",
+  "drones_launched": 155,
+  "drone_interception_pct": 81,
+  "jet_drones": 127,
+  "missiles_launched": 3,
+  "missiles_shot_down": 0,
+  "locations_hit": 26
+ },
+ "russian_mod_drone_claim": {
+  "date": "2026-12-19",
+  "night": 180,
+  "day": 3,
+  "total": 183
+ },
+ "key_targets_hit": [
+  {
+   "target": "Seshcha airfield in the Bryansk region of the Russian Federation and enemy concentration points in the temporarily occupied territory of Luhansk region",
+   "categories": [
+    "Aircraft & airfields"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43229"
+  },
+  {
+   "target": "Manpower concentration points",
+   "categories": [
+    "Troops & equipment"
+   ],
+   "range": "Deep Strike",
+   "source_url": "https://t.me/GeneralStaffZSU/43229"
+  }
+ ],
+ "area_week": {
+  "start": "2026-12-09",
+  "end": "2026-12-15",
+  "km2": -145,
+  "source": "DeepState",
+  "sign": "+ = Russian net gain, − = Ukrainian net gain"
+ },
+ "confirmed_by_name": {
+  "russian_deaths_mediazona": 300131,
+  "mediazona_as_of": "2026-12-18",
+  "ukrainian_killed_ualosses": 106285,
+  "ualosses_as_of": "2026-10-25",
+  "russian_equipment_visually_confirmed_oryx": 24365
+ }
+}

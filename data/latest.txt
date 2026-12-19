@@ -1,0 +1,13 @@
+Russia's war against Ukraine: latest daily figures
+
+Latest report: 19 Dec 2026 (figures for 18 Dec 2026).
+Russian casualties (killed and wounded) since 24 Feb 2022: 1,694,757, of which 1,718 reported for 18 Dec 2026 (7-day average 1,743). Estimated deaths: 808,585. Source: General Staff of Ukraine.
+Russian equipment losses since the invasion: 951,901 (+1,077 for the day): tanks 12,565 (+2); armored personnel vehicles 26,350 (+8); artillery units 53,754 (+21); MLRS 2,358 (+4); air defence systems 1,818 (+1); aircraft 457 (+0); helicopters 356 (+0); warships and boats 36 (+0); submarines 2 (+0); drones (UAV) 648,550 (+678); cruise missiles 5,360 (+0); unarmored vehicles 191,854 (+355); special equipment 5,042 (+0); ground robotic systems 3,399 (+8).
+At the front on 18 Dec 2026: combat engagements 115; Russian kamikaze drones used at the front 5,655; shelling attacks 1,636; air strikes 75; guided aerial bombs 239; MLRS strikes 40; Ukrainian air and artillery strikes 0.
+Overnight air attack (Air Force of Ukraine): 155 strike and jet drones launched, 81% shot down or suppressed; 3 missiles launched, 0 shot down; 26 locations hit or affected by debris.
+Civilians in the overnight attack: 2 killed, 13 injured (State Emergency Service).
+Russia's Ministry of Defence claims it shot down 183 Ukrainian drones (claim, not verified).
+Key targets hit, per the General Staff: Seshcha airfield in the Bryansk region of the Russian Federation and enemy concentration points in the temporarily occupied territory of Luhansk region (Deep Strike); Manpower concentration points (Deep Strike).
+Territory, week 9 Dec 2026 to 15 Dec 2026 (DeepState): Ukrainian net gain of 145.0 km².
+Russian deaths confirmed by name (Mediazona, 18 Dec 2026): 300,131. Russian equipment losses visually confirmed (Oryx): 24,365.
+Open data: https://ukraine.vefgreining.is/data/ (daily.csv, daily.json, latest.json). Source: Russia's War Against Ukraine dashboard by Ragnar Bjartur Guðmundsson, https://ukraine.vefgreining.is/

@@ -1,0 +1,12 @@
+Russia's war against Ukraine: latest daily figures
+
+Latest report: 2 Jan 2027 (figures for 1 Jan 2027).
+Russian casualties (killed and wounded) since 24 Feb 2022: 1,716,529, of which 693 reported for 1 Jan 2027 (7-day average 1,555). Estimated deaths: 821,213. Source: General Staff of Ukraine.
+Russian equipment losses since the invasion: 969,550 (+1,302 for the day): tanks 12,630 (+0); armored personnel vehicles 26,635 (+0); artillery units 54,047 (+16); MLRS 2,370 (+0); air defence systems 1,827 (+0); aircraft 458 (+0); helicopters 356 (+0); warships and boats 36 (+0); submarines 2 (+0); drones (UAV) 661,602 (+1,217); cruise missiles 5,437 (+0); unarmored vehicles 195,601 (+63); special equipment 5,084 (+2); ground robotic systems 3,465 (+4).
+At the front on 1 Jan 2027: combat engagements 48; Russian kamikaze drones used at the front 6,615; shelling attacks 951; air strikes 4; guided aerial bombs 8; MLRS strikes 5; Ukrainian air and artillery strikes 0.
+Overnight air attack (Air Force of Ukraine): 107 strike and jet drones launched, 86% shot down or suppressed; 9 locations hit or affected by debris.
+Civilians in the overnight attack: 0 killed, 13 injured (State Emergency Service).
+Russia's Ministry of Defence claims it shot down 91 Ukrainian drones (claim, not verified).
+Territory, week 20 Dec 2026 to 27 Dec 2026 (DeepState): Ukrainian net gain of 77.9 km².
+Russian deaths confirmed by name (Mediazona, 18 Dec 2026): 300,131. Russian equipment losses visually confirmed (Oryx): 24,437.
+Open data: https://ukraine.vefgreining.is/data/ (daily.csv, daily.json, latest.json). Source: Russia's War Against Ukraine dashboard by Ragnar Bjartur Guðmundsson, https://ukraine.vefgreining.is/
